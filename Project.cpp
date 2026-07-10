@@ -24,7 +24,6 @@ void Project::removeTask(int index) {
     saveState();
     tasks.erase(tasks.begin() + index);
 }
-<<<<<<< HEAD
 void Project::updateTask(int index, const Task& t)
 {
     if (index < 0 || index >= tasks.size())
@@ -33,9 +32,6 @@ void Project::updateTask(int index, const Task& t)
     saveState();        // để Undo hoạt động
     tasks[index] = t;
 }
-=======
-
->>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
 bool Project::extendTask(int index) {
     if(index < 0 || index >= tasks.size()) {
         cout << "Vi tri khong hop le!\n";

@@ -56,10 +56,11 @@ int main() {
         cout << "2. Xoa task\n";
         cout << "3. Hien thi task\n";
         cout << "4. Sap xep task\n";
-        cout << "5. Gia han deadline (+1 ngay)\n";
-        cout << "6. Undo\n";
-        cout << "7. Test nghich ly thoi gian\n";
-        cout << "8. Them 10000 task\n";
+        cout << "5. Cap nhat task\n";
+        cout << "6. Gia han deadline (+1 ngay)\n";
+        cout << "7. Undo\n";
+        cout << "8. Test nghich ly thoi gian\n";
+        cout << "9. Them 10000 task\n";
         cout << "0. Thoat\n";
         
         choice = getSafeInt("Lua chon: ");
@@ -138,7 +139,31 @@ int main() {
             break;
         }
 
-        case 5:
+         case 5:
+        {
+    if (project.size() == 0) {
+        cout << "Danh sach rong!\n";
+        break;
+    }
+
+    int index = getSafeInt("Nhap vi tri task can cap nhat: ", 0, project.size() - 1);
+
+    string name;
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cout << "Ten moi: ";
+    getline(cin, name);
+
+    Date start = getSafeDate("Ngay bat dau moi (d m y): ");
+    Date end = getSafeDate("Deadline moi (d m y): ");
+    int priority = getSafeInt("Uu tien moi (1-10): ", 1, 10);
+
+    Task t(name, start, end, priority);
+    project.updateTask(index, t);
+
+    cout << "Cap nhat thanh cong!\n";
+    break;
+}
+        case 6:
         {
             if (project.size() == 0) {
                 cout << "Danh sach rong! Khong co task de gia han.\n";
@@ -151,13 +176,13 @@ int main() {
             break;
         }
 
-        case 6:
+        case 7:
         {
             project.undo();
             break;
         }
 
-        case 7:
+        case 8:
         {
             cout << "\n=== NGHICH LY THOI GIAN ===\n";
             try {
@@ -174,7 +199,7 @@ int main() {
             break;
         }
 
-        case 8:
+        case 9:
         {
             for(int i = 1; i <= 10000; i++) {
                 // Tao ngay bat dau ngau nhien trong nam 2026

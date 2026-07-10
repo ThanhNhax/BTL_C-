@@ -24,7 +24,14 @@ void Project::removeTask(int index) {
     saveState();
     tasks.erase(tasks.begin() + index);
 }
+void Project::updateTask(int index, const Task& t)
+{
+    if (index < 0 || index >= tasks.size())
+        throw out_of_range("Vi tri khong hop le");
 
+    saveState();        // để Undo hoạt động
+    tasks[index] = t;
+}
 bool Project::extendTask(int index) {
     if(index < 0 || index >= tasks.size()) {
         cout << "Vi tri khong hop le!\n";

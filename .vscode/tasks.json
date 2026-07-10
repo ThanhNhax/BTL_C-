@@ -2,30 +2,23 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "type": "shell",
             "label": "Build C++ Project (g++)",
-            "command": "g++",
+            "type": "shell",
+            "command": "cmd",
             "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-static",
-                "-static-libgcc",
-                "-static-libstdc++",
-                "*.cpp",
-                "-o",
-                "main.exe"
+                "/c",
+                "C:\\msys64\\ucrt64\\bin\\g++.exe -fdiagnostics-color=always -g *.cpp -o main.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
             },
-            "problemMatcher": [
-                "$gcc"
-            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
             },
-            "detail": "Compiles all source files in the project into main.exe"
+            "problemMatcher": [
+                "$gcc"
+            ]
         }
     ]
 }

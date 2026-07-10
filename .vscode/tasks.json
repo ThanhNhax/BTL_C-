@@ -4,10 +4,10 @@
         {
             "label": "Build C++ Project (g++)",
             "type": "shell",
-            "command": "cmd",
+            "command": "/bin/bash",
             "args": [
-                "/c",
-                "C:\\msys64\\ucrt64\\bin\\g++.exe -fdiagnostics-color=always -g *.cpp -o main.exe"
+                "-c",
+                "g++ -fdiagnostics-color=always -g main.cpp Project.cpp Task.cpp Date.cpp -o main.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"

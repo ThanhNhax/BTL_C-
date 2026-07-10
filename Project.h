@@ -16,7 +16,10 @@ public:
     void saveState();
     void addTask(const Task& t);
     void removeTask(int index);
+<<<<<<< HEAD
     void updateTask(int index, const Task& t);
+=======
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
     bool extendTask(int index);
     void sortTasks();
     void undo();

@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "version": "0.2.0",
   "configurations": [
     {
@@ -42,4 +43,30 @@
       ]
     }
   ]
+=======
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug C++ Project (MinGW GDB)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Build C++ Project (g++)"
+        }
+    ]
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
 }

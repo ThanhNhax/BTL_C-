@@ -56,11 +56,18 @@ int main() {
         cout << "2. Xoa task\n";
         cout << "3. Hien thi task\n";
         cout << "4. Sap xep task\n";
+<<<<<<< HEAD
         cout << "5. cap nhat task\n";
         cout << "6. Gia han deadline (+1 ngay)\n";
         cout << "7. Undo\n";
         cout << "8. Test nghich ly thoi gian\n";
         cout << "9. Them 10000 task\n";
+=======
+        cout << "5. Gia han deadline (+1 ngay)\n";
+        cout << "6. Undo\n";
+        cout << "7. Test nghich ly thoi gian\n";
+        cout << "8. Them 10000 task\n";
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
         cout << "0. Thoat\n";
         
         choice = getSafeInt("Lua chon: ");
@@ -139,6 +146,7 @@ int main() {
             break;
         }
 
+<<<<<<< HEAD
          case 5:
         {
     if (project.size() == 0) {
@@ -164,6 +172,9 @@ int main() {
     break;
 }
         case 6:
+=======
+        case 5:
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
         {
             if (project.size() == 0) {
                 cout << "Danh sach rong! Khong co task de gia han.\n";
@@ -176,13 +187,21 @@ int main() {
             break;
         }
 
+<<<<<<< HEAD
         case 7:
+=======
+        case 6:
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
         {
             project.undo();
             break;
         }
 
+<<<<<<< HEAD
         case 8:
+=======
+        case 7:
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
         {
             cout << "\n=== NGHICH LY THOI GIAN ===\n";
             try {
@@ -199,7 +218,11 @@ int main() {
             break;
         }
 
+<<<<<<< HEAD
         case 9:
+=======
+        case 8:
+>>>>>>> b7e5022c9a89348dea1dd388ccc317d489b060db
         {
             for(int i = 1; i <= 10000; i++) {
                 // Tao ngay bat dau ngau nhien trong nam 2026
